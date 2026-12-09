@@ -6,6 +6,8 @@ Alexander Gellert (Tiny Heart Studios) is an independent game developer speciali
 
 ## Official Links
 - Main Website: https://a-gellert.github.io/
+- Games Catalog: https://a-gellert.github.io/games/
+- Play The Great Potato War in browser: https://a-gellert.github.io/games/the-great-potato-war/
 - Blog & Devlogs: https://a-gellert.github.io/blog/
 - Game Market Analytics: https://a-gellert.github.io/trends/
 - Privacy Policies: https://a-gellert.github.io/privacy/
@@ -13,11 +15,14 @@ Alexander Gellert (Tiny Heart Studios) is an independent game developer speciali
 - Developer Email: oblistud@gmail.com
 
 ## Published Games & Projects
+Each game has a detail page with a description, features and platform links.
+- The Great Potato War (Defold, HTML5 turn-based artillery) — play in browser: https://a-gellert.github.io/games/the-great-potato-war/ (itch.io: https://tiny-heart.itch.io/the-great-potato-war; Google Play: https://play.google.com/store/apps/details?id=com.turnbased.artillery.potato.war)
 - Smash Arena (Defold, PvP Action Arena) on Google Play: https://play.google.com/store/apps/details?id=best.pvp.smasharena.battle
 - Numbert: Brain Puzzles (Defold, Math & Logic IQ Trainer) on Google Play: https://play.google.com/store/apps/details?id=brain.puzzles.iq.braintraining.math.logictrainer
 - Ragdoll Destruction Playground (Physics Sandbox) on Google Play: https://play.google.com/store/apps/details?id=com.Ragdoll.Playground.Sandbox.Physics.RagdollDestructionPlayground
 - Master Of 3 Tiles (Mahjong / Tile Matching) on Google Play: https://play.google.com/store/apps/details?id=com.tinyheartstudios.brainstorm
 - Perimeter Survival (Unity, 3D Forest Shelter Survival) on Google Play: https://play.google.com/store/apps/details?id=com.ths.survival.forest.shelter.monsters
+- Mine Kart. Crash & Craft 3D (Defold, arcade 3D racing) on Google Play: https://play.google.com/store/apps/details?id=minekart.pixelracing.bestracing
 
 ## Blog Categories
 - Devlog: Technical deep dives into netcode, physics, architecture and production decisions.

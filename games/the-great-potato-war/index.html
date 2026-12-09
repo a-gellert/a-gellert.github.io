@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07090e">
+    <link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <title>The Great Potato War — играть в браузере | Артиллерия на Defold</title>
+    <meta name="description" content="The Great Potato War — пошаговый артиллерийский шутер про картофельный спецназ. Играйте прямо в браузере: разрушаемый ландшафт, ветер, 15+ оружий и hotseat на двоих.">
+    <meta name="keywords" content="The Great Potato War, играть в браузере, HTML5 игра, Defold, артиллерия, пошаговая игра, картофель, artillery game, itch.io">
+    <meta name="author" content="Alexander Gellert">
+    <link rel="canonical" href="https://a-gellert.github.io/games/the-great-potato-war/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Open Graph / Facebook / Telegram -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Alexander Gellert — Games">
+    <meta property="og:url" content="https://a-gellert.github.io/games/the-great-potato-war/">
+    <meta property="og:title" content="The Great Potato War — играть в браузере | Артиллерия на Defold">
+    <meta property="og:description" content="The Great Potato War — пошаговый артиллерийский шутер про картофельный спецназ. Играйте прямо в браузере: разрушаемый ландшафт, ветер, 15+ оружий и hotseat на двоих.">
+    <meta property="og:image" content="https://a-gellert.github.io/images/games/the-great-potato-war/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The Great Potato War — играть в браузере | Артиллерия на Defold">
+    <meta name="twitter:description" content="The Great Potato War — пошаговый артиллерийский шутер про картофельный спецназ. Играйте прямо в браузере: разрушаемый ландшафт, ветер, 15+ оружий и hotseat на двоих.">
+    <meta name="twitter:image" content="https://a-gellert.github.io/images/games/the-great-potato-war/cover.jpg">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "The Great Potato War",
+  "description": "The Great Potato War — пошаговый артиллерийский шутер про картофельный спецназ. Играйте прямо в браузере: разрушаемый ландшафт, ветер, 15+ оружий и hotseat на двоих.",
+  "url": "https://a-gellert.github.io/games/the-great-potato-war/",
+  "image": "https://a-gellert.github.io/images/games/the-great-potato-war/cover.jpg",
+  "genre": "Пошаговая артиллерия",
+  "gamePlatform": [
+    "Web browser",
+    "Android"
+  ],
+  "operatingSystem": "Web browser, Android",
+  "applicationCategory": "GameApplication",
+  "author": {
+    "@type": "Person",
+    "name": "Alexander Gellert",
+    "url": "https://a-gellert.github.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Tiny Heart Studios",
+    "url": "https://a-gellert.github.io/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  },
+  "datePublished": "2026-11-22",
+  "screenshot": [
+    "https://a-gellert.github.io/images/games/the-great-potato-war/screen-1.jpg",
+    "https://a-gellert.github.io/images/games/the-great-potato-war/screen-2.jpg",
+    "https://a-gellert.github.io/images/games/the-great-potato-war/screen-3.jpg",
+    "https://a-gellert.github.io/images/games/the-great-potato-war/screen-4.jpg",
+    "https://a-gellert.github.io/images/games/the-great-potato-war/screen-5.jpg"
+  ]
+}
+    </script>
+
+    <link rel="stylesheet" href="../../style.css">
+    <script>
+        document.documentElement.classList.add('js');
+        window.setTimeout(function () {
+            if (!window.__UI_MOTION_BOOTED__) document.documentElement.classList.remove('js');
+        }, 3000);
+    </script>
+</head>
+<body>
+
+<div class="scroll-progress"><div class="scroll-progress__bar"></div></div>
+
+<!-- Navigation Bar -->
+<nav class="top-nav">
+    <div class="nav-container">
+        <a href="../../" class="nav-brand">
+            <span class="nav-avatar-mini">AG</span>
+            <span>Alexander Gellert</span>
+        </a>
+        <button class="nav-menu-btn" type="button" aria-label="Открыть меню" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links">
+            <a href="../../games/" class="nav-link active">Игры</a>
+            <a href="../../blog/" class="nav-link">Блог</a>
+            <a href="../../trends/" class="nav-link">Рынок</a>
+            <a href="https://t.me/tiny_game" target="_blank" rel="noopener" class="nav-tg-btn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .37z"/></svg>
+                @tiny_game
+            </a>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+
+<main>
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="../../">Главная</a>
+        <span class="breadcrumbs-sep">/</span>
+        <a href="../../games/">Игры</a>
+        <span class="breadcrumbs-sep">/</span>
+        <span aria-current="page">The Great Potato War</span>
+    </nav>
+
+    <section class="game-hero" style="--game-cover: url('../../images/games/the-great-potato-war/cover.jpg'); --game-accent: #f5b32e;" data-reveal>
+        <div class="game-hero-inner">
+            <img class="game-hero-icon" src="../../images/games/the-great-potato-war/icon.jpg" alt="The Great Potato War — иконка" width="112" height="112" decoding="async">
+            <div class="game-hero-body">
+                <div class="game-hero-eyebrow">
+                    <span class="game-hero-live"><span class="game-card-live"></span>Можно играть прямо здесь</span>
+                    <span class="game-hero-dot">•</span>
+                    <span>Браузер + Android</span>
+                </div>
+                <h1 class="game-hero-title">The Great Potato War</h1>
+                <p class="game-hero-tagline">Пошаговая артиллерия: картофельный спецназ, ветер и полностью разрушаемый ландшафт.</p>
+                <div class="game-hero-tags">
+                    <span class="tag tag-highlight">Defold</span>
+                    <span class="tag">Artillery</span>
+                    <span class="tag">Turn-based</span>
+                    <span class="tag">2 Player</span>
+                </div>
+                <div class="links-row game-hero-actions">
+                        <a class="btn btn-primary" href="#play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> Играть в браузере</a>
+                        <a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.turnbased.artillery.potato.war" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186a2.372 2.372 0 0 1-.61-1.616V3.43c0-.64.225-1.229.609-1.616zM15.206 13.414l2.766-2.766a1.18 1.18 0 0 1 1.67 0l2.744 2.744a1.18 1.18 0 0 1 0 1.67l-2.744 2.744a1.18 1.18 0 0 1-1.67 0l-2.766-2.766zM4.743 0.68L14.73 10.667l-2.35 2.35L1.758 2.395A2.378 2.378 0 0 1 4.743.68zM4.743 23.32a2.378 2.378 0 0 1-2.985-1.715l10.622-10.622 2.35 2.35L4.743 23.32z"/></svg> Android</a>
+                        <a class="btn btn-outline" href="https://tiny-heart.itch.io/the-great-potato-war" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.13 4.63c-1.36 1.44-2.1 3.2-2.1 4.62 0 1.5.98 2.7 2.2 2.7 1.23 0 2.2-1.2 2.2-2.7 0 1.5.98 2.7 2.2 2.7 1.24 0 2.2-1.2 2.2-2.7 0 1.5 1 2.7 2.24 2.7 1.24 0 2.24-1.2 2.24-2.7 0 1.5.97 2.7 2.2 2.7 1.22 0 2.2-1.2 2.2-2.7 0 1.5.98 2.7 2.2 2.7 1.22 0 2.2-1.2 2.2-2.7 0-1.42-.74-3.18-2.1-4.62C19.6 1.07 12.93 1 12 1s-7.6.07-8.87 3.63zM4.3 13.35c0 5.02 1.05 9.3 7.7 9.3s7.7-4.28 7.7-9.3c0 1.5-1 2.7-2.24 2.7-1.24 0-2.24-1.2-2.24-2.7 0 1.5-.97 2.7-2.2 2.7-1.22 0-2.2-1.2-2.2-2.7 0 1.5-1 2.7-2.24 2.7-1.24 0-2.24-1.2-2.24-2.7 0 1.5-1 2.7-2.24 2.7-1.24 0-2.2-1.2-2.2-2.7z"/></svg> itch.io</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="game-play" id="play" data-reveal>
+                <div class="game-player" data-game-embed="https://itch.io/embed-upload/20736847?color=07090e" data-game-title="The Great Potato War">
+                    <img class="game-player-poster" src="../../images/games/the-great-potato-war/cover.jpg" alt="The Great Potato War — обложка" loading="lazy" decoding="async">
+                    <div class="game-player-overlay">
+                        <span class="game-player-kicker">Defold · работает в браузере</span>
+                        <button class="game-player-start" type="button">
+                            <span class="game-player-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+                            <span>Играть сейчас</span>
+                        </button>
+                        <span class="game-player-hint">Игра загрузится с itch.io прямо на этой странице</span>
+                    </div>
+                    <button class="game-player-fullscreen" type="button" aria-label="На весь экран" title="На весь экран">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>
+                    </button>
+                </div>
+                <div class="game-play-note">
+                    <span>Бесплатно, без установки: игра встроена с itch.io. Лучше всего — в горизонтальной ориентации.</span>
+                    <a href="https://tiny-heart.itch.io/the-great-potato-war" target="_blank" rel="noopener">Открыть на itch.io ↗</a>
+                </div>
+            </section>
+
+    <div class="game-layout">
+        <div class="game-main">
+            <section class="game-block">
+                <h2 class="game-block-title"><span class="game-block-num">01 //</span> Об игре</h2>
+                <div class="game-description">
+                    <p>The Great Potato War — пошаговый артиллерийский шутер, где отряд боевого картофеля сражается за плавучие острова. Каждый выстрел меняет поле боя: земля крошится от попаданий, враги падают в лаву, а неудачный рикошет может стоить раунда.</p>
+                    <p>Управление как у рогатки: оттяните прицел, оцените силу и направление ветра, выстройте траекторию — и отпускайте. Просто для первого выстрела, глубоко для точных трюков на дистанции.</p>
+                </div>
+            </section>
+
+            <section class="game-block">
+                <h2 class="game-block-title"><span class="game-block-num">02 //</span> Что внутри</h2>
+                <div class="game-features">
+                    <div class="game-feature">
+                        <span class="game-feature-num">01</span>
+                        <div>
+                            <h3>Разрушаемый ландшафт</h3>
+                            <p>Кратеры, обвалы и падения в лаву: острова меняются после каждого попадания.</p>
+                        </div>
+                    </div>
+                    <div class="game-feature">
+                        <span class="game-feature-num">02</span>
+                        <div>
+                            <h3>Управление «рогаткой»</h3>
+                            <p>Один жест: оттянули, прицелились по траектории, отпустили. Работает мышью и пальцем.</p>
+                        </div>
+                    </div>
+                    <div class="game-feature">
+                        <span class="game-feature-num">03</span>
+                        <div>
+                            <h3>15+ видов оружия</h3>
+                            <p>Базуки, кластерные бомбы, гранаты-толкушки, снайперки, динамит, мины и авиаудары.</p>
+                        </div>
+                    </div>
+                    <div class="game-feature">
+                        <span class="game-feature-num">04</span>
+                        <div>
+                            <h3>Ветер и баллистика</h3>
+                            <p>Направление и сила ветра меняют полёт снаряда — учитесь читать погоду на карте.</p>
+                        </div>
+                    </div>
+                    <div class="game-feature">
+                        <span class="game-feature-num">05</span>
+                        <div>
+                            <h3>Кампания и hotseat</h3>
+                            <p>Миссии против ИИ или дуэль на двоих на одном устройстве.</p>
+                        </div>
+                    </div>
+                    <div class="game-feature">
+                        <span class="game-feature-num">06</span>
+                        <div>
+                            <h3>HTML5 без установки</h3>
+                            <p>Сборка Defold запускается в браузере и работает офлайн после загрузки.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="game-block">
+                <h2 class="game-block-title"><span class="game-block-num">03 //</span> Скриншоты</h2>
+                <div class="game-screenshots">
+                    <a class="game-shot game-shot--wide" href="../../images/games/the-great-potato-war/screen-1.jpg" target="_blank" rel="noopener">
+                        <img src="../../images/games/the-great-potato-war/screen-1.jpg" alt="Тактическая дуэль картофельного спецназа" loading="lazy" decoding="async" width="1280" height="720">
+                    </a>
+                    <a class="game-shot" href="../../images/games/the-great-potato-war/screen-2.jpg" target="_blank" rel="noopener">
+                        <img src="../../images/games/the-great-potato-war/screen-2.jpg" alt="Разрушаемый ландшафт и лава" loading="lazy" decoding="async" width="1280" height="720">
+                    </a>
+                    <a class="game-shot" href="../../images/games/the-great-potato-war/screen-3.jpg" target="_blank" rel="noopener">
+                        <img src="../../images/games/the-great-potato-war/screen-3.jpg" alt="Арсенал: гранаты, базуки и авиаудары" loading="lazy" decoding="async" width="1280" height="720">
+                    </a>
+                    <a class="game-shot" href="../../images/games/the-great-potato-war/screen-4.jpg" target="_blank" rel="noopener">
+                        <img src="../../images/games/the-great-potato-war/screen-4.jpg" alt="Баллистика и ветер" loading="lazy" decoding="async" width="1280" height="720">
+                    </a>
+                    <a class="game-shot" href="../../images/games/the-great-potato-war/screen-5.jpg" target="_blank" rel="noopener">
+                        <img src="../../images/games/the-great-potato-war/screen-5.jpg" alt="Биомы: ледяные пики и пещеры" loading="lazy" decoding="async" width="1280" height="720">
+                    </a>
+                </div>
+            </section>
+            <section class="game-block">
+                <h2 class="game-block-title"><span class="game-block-num">04 //</span> Как играть</h2>
+                <ul class="game-controls">
+                    <li>Оттяните прицел мышью или пальцем и отпустите — картофель выстрелит.</li>
+                    <li>Следите за индикатором WIND в верхней части экрана: ветер сносит снаряд.</li>
+                    <li>Клавиша Q — смена оружия, Esc — меню.</li>
+                    <li>Используйте линию траектории и рельеф, чтобы попадать за укрытия.</li>
+                </ul>
+            </section>
+            
+        </div>
+
+        <aside class="game-sidebar">
+            <div class="card game-sidebar-card">
+                <h2 class="game-sidebar-title">Детали</h2>
+                <dl class="game-info-list">
+                        <div class="game-info-row"><dt>Движок</dt><dd>Defold</dd></div>
+                        <div class="game-info-row"><dt>Жанр</dt><dd>Пошаговая артиллерия</dd></div>
+                        <div class="game-info-row"><dt>Платформы</dt><dd>Браузер, Android</dd></div>
+                        <div class="game-info-row"><dt>Режим</dt><dd>1–2 игрока</dd></div>
+                        <div class="game-info-row"><dt>Цена</dt><dd>Бесплатно</dd></div>
+                        <div class="game-info-row"><dt>Статус</dt><dd>Релиз</dd></div>
+                        <div class="game-info-row"><dt>Релиз</dt><dd>22 ноября 2026</dd></div>
+                </dl>
+            </div>
+            <div class="card game-sidebar-card game-sidebar-links">
+                <h2 class="game-sidebar-title">Ссылки</h2>
+                        <a class="sidebar-link" href="#play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg> Играть в браузере</a>
+                        <a class="sidebar-link" href="https://play.google.com/store/apps/details?id=com.turnbased.artillery.potato.war" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186a2.372 2.372 0 0 1-.61-1.616V3.43c0-.64.225-1.229.609-1.616zM15.206 13.414l2.766-2.766a1.18 1.18 0 0 1 1.67 0l2.744 2.744a1.18 1.18 0 0 1 0 1.67l-2.744 2.744a1.18 1.18 0 0 1-1.67 0l-2.766-2.766zM4.743 0.68L14.73 10.667l-2.35 2.35L1.758 2.395A2.378 2.378 0 0 1 4.743.68zM4.743 23.32a2.378 2.378 0 0 1-2.985-1.715l10.622-10.622 2.35 2.35L4.743 23.32z"/></svg> Google Play</a>
+                        <a class="sidebar-link" href="https://tiny-heart.itch.io/the-great-potato-war" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.13 4.63c-1.36 1.44-2.1 3.2-2.1 4.62 0 1.5.98 2.7 2.2 2.7 1.23 0 2.2-1.2 2.2-2.7 0 1.5.98 2.7 2.2 2.7 1.24 0 2.2-1.2 2.2-2.7 0 1.5 1 2.7 2.24 2.7 1.24 0 2.24-1.2 2.24-2.7 0 1.5.97 2.7 2.2 2.7 1.22 0 2.2-1.2 2.2-2.7 0 1.5.98 2.7 2.2 2.7 1.22 0 2.2-1.2 2.2-2.7 0-1.42-.74-3.18-2.1-4.62C19.6 1.07 12.93 1 12 1s-7.6.07-8.87 3.63zM4.3 13.35c0 5.02 1.05 9.3 7.7 9.3s7.7-4.28 7.7-9.3c0 1.5-1 2.7-2.24 2.7-1.24 0-2.24-1.2-2.24-2.7 0 1.5-.97 2.7-2.2 2.7-1.22 0-2.2-1.2-2.2-2.7 0 1.5-1 2.7-2.24 2.7-1.24 0-2.24-1.2-2.24-2.7 0 1.5-1 2.7-2.24 2.7-1.24 0-2.2-1.2-2.2-2.7z"/></svg> Страница на itch.io</a>
+            </div>
+            <div class="card game-sidebar-card game-sidebar-tg">
+                <h2 class="game-sidebar-title">Девлог</h2>
+                <p>Разборы механик, шейдеры и цифры релизов — в канале @tiny_game.</p>
+                <a class="btn btn-telegram" href="https://t.me/tiny_game" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .37z"/></svg> Подписаться</a>
+            </div>
+        </aside>
+    </div>
+
+    <section class="game-block">
+                <div class="section-header game-block-header">
+                    <h2 class="game-block-title"><span class="game-block-num">05 //</span> Другие игры</h2>
+                    <a href="../../games/" class="section-header-link">Все игры →</a>
+                </div>
+                <div class="games-grid">
+                    <a class="card game-card" href="../../games/smash-arena/" data-reveal>
+                    <div class="game-card-top">
+                        <img src="../../images/smash_arena.png" alt="Smash Arena — иконка" class="game-icon" loading="lazy" decoding="async" width="64" height="64">
+                        <div class="game-info">
+                            <h3 class="game-title">Smash Arena</h3>
+                            <div class="tags-row">
+                                <span class="tag tag-highlight">Defold</span>
+                                <span class="tag">PvP Action</span>
+                                <span class="tag">Multiplayer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="game-desc">Соревновательная PvP-арена на Defold: уникальные герои, тактические бои и короткие матчи.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform">Android</span>
+                        <span class="game-card-cta">Открыть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
+                    </div>
+                </a>
+                    <a class="card game-card" href="../../games/numbert/" data-reveal>
+                    <div class="game-card-top">
+                        <img src="../../images/numbert.png" alt="Numbert: Brain Puzzles — иконка" class="game-icon" loading="lazy" decoding="async" width="64" height="64">
+                        <div class="game-info">
+                            <h3 class="game-title">Numbert: Brain Puzzles</h3>
+                            <div class="tags-row">
+                                <span class="tag tag-highlight">Defold</span>
+                                <span class="tag">Math</span>
+                                <span class="tag">Logic</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="game-desc">Тренажёр логики и счёта: головоломки генерируются с гарантированным решением.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform">Android</span>
+                        <span class="game-card-cta">Открыть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
+                    </div>
+                </a>
+                    <a class="card game-card" href="../../games/ragdoll-destruction/" data-reveal>
+                    <div class="game-card-top">
+                        <img src="../../images/ragdoll.png" alt="Ragdoll Destruction — иконка" class="game-icon" loading="lazy" decoding="async" width="64" height="64">
+                        <div class="game-info">
+                            <h3 class="game-title">Ragdoll Destruction</h3>
+                            <div class="tags-row">
+                                <span class="tag tag-highlight">Physics</span>
+                                <span class="tag">Sandbox</span>
+                                <span class="tag">Ragdoll</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="game-desc">Physics sandbox на Android: стройте ловушки, запускайте цепные реакции и зарабатывайте очки за разрушения.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform">Android</span>
+                        <span class="game-card-cta">Открыть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
+                    </div>
+                </a>
+                </div>
+            </section>
+
+</main>
+
+<footer>
+        <div class="footer-nav">
+            <a href="../../games/">Игры</a>
+            <a href="../../blog/">Блог</a>
+            <a href="../../trends/">Рынок</a>
+            <a href="../../privacy/">Privacy</a>
+            <a href="https://t.me/tiny_game" target="_blank" rel="noopener" class="footer-tg-link">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .37z"/></svg>
+                Telegram @tiny_game
+            </a>
+            <a href="mailto:oblistud@gmail.com">Контакты</a>
+        </div>
+        <div class="footer-bottom">
+            © 2026 Alexander Gellert. Tiny Heart Studios. All rights reserved.<br>
+            <a href="../../privacy/">Privacy</a> •
+            <a href="../../privacy/smash-arena/">Smash Arena</a> •
+            <a href="../../privacy/numbert/">Numbert</a> •
+            <a href="../../privacy/ragdoll-destruction/">Ragdoll</a> •
+            <a href="../../privacy/master-of-3-tiles/">Master of 3 Tiles</a> •
+            <a href="../../privacy/perimeter/">Perimeter</a> •
+            <a href="../../privacy/mine-kart/">Mine Kart</a> •
+            <a href="../../app-ads.txt">app-ads.txt</a>
+        </div>
+    </footer>
+
+</div>
+
+<script src="../../js/game-player.js"></script>
+<script src="../../js/main.js"></script>
+
+</body>
+</html>

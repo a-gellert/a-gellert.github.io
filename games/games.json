@@ -1,0 +1,291 @@
+{
+  "site": "https://a-gellert.github.io",
+  "itchColor": "07090e",
+  "games": [
+    {
+      "slug": "the-great-potato-war",
+      "title": "The Great Potato War",
+      "tagline": "Пошаговая артиллерия: картофельный спецназ, ветер и полностью разрушаемый ландшафт.",
+      "short": "Артиллерийский шутер про картофельный спецназ: тяните рогатку, учитывайте ветер и разносите острова в клочья. Играется прямо в браузере.",
+      "icon": "images/games/the-great-potato-war/icon.jpg",
+      "cover": "images/games/the-great-potato-war/cover.jpg",
+      "accent": "#f5b32e",
+      "kind": "web",
+      "tags": ["Defold", "Artillery", "Turn-based", "2 Player"],
+      "engine": "Defold",
+      "genre": "Пошаговая артиллерия",
+      "players": "1–2 игрока",
+      "price": "Бесплатно",
+      "status": "Релиз",
+      "statusLabel": "Доступна в браузере",
+      "releaseDate": "2026-11-22",
+      "description": [
+        "The Great Potato War — пошаговый артиллерийский шутер, где отряд боевого картофеля сражается за плавучие острова. Каждый выстрел меняет поле боя: земля крошится от попаданий, враги падают в лаву, а неудачный рикошет может стоить раунда.",
+        "Управление как у рогатки: оттяните прицел, оцените силу и направление ветра, выстройте траекторию — и отпускайте. Просто для первого выстрела, глубоко для точных трюков на дистанции."
+      ],
+      "features": [
+        { "title": "Разрушаемый ландшафт", "text": "Кратеры, обвалы и падения в лаву: острова меняются после каждого попадания." },
+        { "title": "Управление «рогаткой»", "text": "Один жест: оттянули, прицелились по траектории, отпустили. Работает мышью и пальцем." },
+        { "title": "15+ видов оружия", "text": "Базуки, кластерные бомбы, гранаты-толкушки, снайперки, динамит, мины и авиаудары." },
+        { "title": "Ветер и баллистика", "text": "Направление и сила ветра меняют полёт снаряда — учитесь читать погоду на карте." },
+        { "title": "Кампания и hotseat", "text": "Миссии против ИИ или дуэль на двоих на одном устройстве." },
+        { "title": "HTML5 без установки", "text": "Сборка Defold запускается в браузере и работает офлайн после загрузки." }
+      ],
+      "controls": [
+        "Оттяните прицел мышью или пальцем и отпустите — картофель выстрелит.",
+        "Следите за индикатором WIND в верхней части экрана: ветер сносит снаряд.",
+        "Клавиша Q — смена оружия, Esc — меню.",
+        "Используйте линию траектории и рельеф, чтобы попадать за укрытия."
+      ],
+      "screenshots": [
+        { "src": "images/games/the-great-potato-war/screen-1.jpg", "alt": "Тактическая дуэль картофельного спецназа" },
+        { "src": "images/games/the-great-potato-war/screen-2.jpg", "alt": "Разрушаемый ландшафт и лава" },
+        { "src": "images/games/the-great-potato-war/screen-3.jpg", "alt": "Арсенал: гранаты, базуки и авиаудары" },
+        { "src": "images/games/the-great-potato-war/screen-4.jpg", "alt": "Баллистика и ветер" },
+        { "src": "images/games/the-great-potato-war/screen-5.jpg", "alt": "Биомы: ледяные пики и пещеры" }
+      ],
+      "links": {
+        "itch": "https://tiny-heart.itch.io/the-great-potato-war",
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.turnbased.artillery.potato.war"
+      },
+      "web": {
+        "embed": "https://itch.io/embed-upload/20736847?color=07090e",
+        "note": "Бесплатно, без установки: игра встроена с itch.io."
+      },
+      "relatedArticles": [],
+      "seo": {
+        "title": "The Great Potato War — играть в браузере | Артиллерия на Defold",
+        "description": "The Great Potato War — пошаговый артиллерийский шутер про картофельный спецназ. Играйте прямо в браузере: разрушаемый ландшафт, ветер, 15+ оружий и hotseat на двоих.",
+        "keywords": "The Great Potato War, играть в браузере, HTML5 игра, Defold, артиллерия, пошаговая игра, картофель, artillery game, itch.io"
+      }
+    },
+    {
+      "slug": "smash-arena",
+      "title": "Smash Arena",
+      "tagline": "Быстрый PvP-экшен на арене: выбирайте героя, читайте бой и поднимайтесь в рейтинге.",
+      "short": "Соревновательная PvP-арена на Defold: уникальные герои, тактические бои и короткие матчи.",
+      "icon": "images/smash_arena.png",
+      "accent": "#38bdf8",
+      "kind": "android",
+      "tags": ["Defold", "PvP Action", "Multiplayer"],
+      "engine": "Defold",
+      "genre": "PvP-экшен",
+      "players": "Онлайн",
+      "price": "Бесплатно",
+      "status": "Релиз",
+      "statusLabel": "Google Play",
+      "description": [
+        "Smash Arena — соревновательный PvP-экшен, где решают не рефлексы сами по себе, а выбор героя, позиция и тайминг способностей. Матчи короткие, порог входа низкий, потолок — высокий.",
+        "Игра построена на Defold: фиксированный сетевой тик, клиентское предсказание и реконсиляция удерживают бой отзывчивым даже на мобильном интернете."
+      ],
+      "features": [
+        { "title": "Уникальные герои", "text": "Разные наборы способностей и роли — под свой стиль игры." },
+        { "title": "Тактические бои", "text": "Позиция и тайминг важнее скорости нажатий." },
+        { "title": "Рейтинговый прогресс", "text": "Короткие матчи и рост по таблице лидеров." },
+        { "title": "Сетевой код", "text": "Предсказание, реконсиляция и дельта-снепшоты на 60 FPS." }
+      ],
+      "controls": [],
+      "screenshots": [],
+      "links": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=best.pvp.smasharena.battle",
+        "privacy": "privacy/smash-arena/"
+      },
+      "relatedArticles": ["smash-arena-netcode-defold"],
+      "seo": {
+        "title": "Smash Arena — PvP-арена на Defold | Alexander Gellert",
+        "description": "Smash Arena — мобильный PvP-экшен на Defold: уникальные герои, тактические бои, клиентское предсказание и стабильные 60 FPS. Скачать на Google Play.",
+        "keywords": "Smash Arena, PvP игра, Defold, мобильный экшен, сетевая игра, Google Play"
+      }
+    },
+    {
+      "slug": "numbert",
+      "title": "Numbert: Brain Puzzles",
+      "tagline": "Математические головоломки с процедурной генерацией и честной сложностью.",
+      "short": "Тренажёр логики и счёта: головоломки генерируются с гарантированным решением.",
+      "icon": "images/numbert.png",
+      "accent": "#a855f7",
+      "kind": "android",
+      "tags": ["Defold", "Math", "Logic", "Puzzle"],
+      "engine": "Defold",
+      "genre": "Головоломка",
+      "players": "Одиночная",
+      "price": "Бесплатно",
+      "status": "Релиз",
+      "statusLabel": "Google Play",
+      "description": [
+        "Numbert — тренажёр математики и логики. Каждая головоломка строится обратным конструированием: генератор сначала создаёт решение, а потом прячет часть условий, поэтому тупиковых раскладов не бывает.",
+        "Сложность растёт адаптивно: игра отслеживает точность и время и добавляет новые правила только тогда, когда предыдущие освоены."
+      ],
+      "features": [
+        { "title": "Гарантированное решение", "text": "Обратная генерация исключает нерешаемые раскладки." },
+        { "title": "Адаптивная сложность", "text": "Новые правила появляются по мере освоения текущих." },
+        { "title": "Тренировка счёта", "text": "Короткие сессии на арифметику, логику и внимание." },
+        { "title": "Без спешки", "text": "Подсказки без спойлеров и комфортный темп." }
+      ],
+      "controls": [],
+      "screenshots": [],
+      "links": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=brain.puzzles.iq.braintraining.math.logictrainer",
+        "privacy": "privacy/numbert/"
+      },
+      "relatedArticles": ["numbert-math-puzzle-architecture"],
+      "seo": {
+        "title": "Numbert: Brain Puzzles — математические головоломки | Alexander Gellert",
+        "description": "Numbert — мобильный тренажёр математики и логики с процедурной генерацией и гарантированным решением. Скачать на Google Play.",
+        "keywords": "Numbert, математические головоломки, IQ тренажёр, логика, Defold, Google Play"
+      }
+    },
+    {
+      "slug": "ragdoll-destruction",
+      "title": "Ragdoll Destruction",
+      "tagline": "Физическая песочница: эксперименты, ловушки и полный хаос с тряпичными человечками.",
+      "short": "Physics sandbox на Android: стройте ловушки, запускайте цепные реакции и зарабатывайте очки за разрушения.",
+      "icon": "images/ragdoll.png",
+      "accent": "#f43f5e",
+      "kind": "android",
+      "tags": ["Physics", "Sandbox", "Ragdoll"],
+      "engine": "Unity",
+      "genre": "Физическая песочница",
+      "players": "Одиночная",
+      "price": "Бесплатно",
+      "status": "Релиз",
+      "statusLabel": "Google Play",
+      "description": [
+        "Ragdoll Destruction — песочница на физике. Собирайте конструкции, расставляйте ловушки и смотрите, как тряпичные персонажи реагируют на гравитацию, удары и взрывы.",
+        "Обязательных целей нет: выполняйте испытания на очки или просто ставьте эксперименты и делитесь самыми смешными падениями."
+      ],
+      "features": [
+        { "title": "Ragdoll-физика", "text": "Реакция на удары, взрывы и падения выглядит живо и непредсказуемо." },
+        { "title": "Конструктор ловушек", "text": "Собирайте цепные реакции из предметов и механизмов." },
+        { "title": "Очки за разрушения", "text": "Испытания и таблица результатов для любителей рекордов." },
+        { "title": "Косметика", "text": "Лица, костюмы и шлемы для персонажей." }
+      ],
+      "controls": [],
+      "screenshots": [],
+      "links": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.Ragdoll.Playground.Sandbox.Physics.RagdollDestructionPlayground",
+        "privacy": "privacy/ragdoll-destruction/"
+      },
+      "relatedArticles": ["ragdoll-physics-sandbox-breakdown"],
+      "seo": {
+        "title": "Ragdoll Destruction — физическая песочница на Android | Alexander Gellert",
+        "description": "Ragdoll Destruction — мобильная physics-sandbox: ловушки, цепные реакции и разрушения с тряпичными персонажами. Скачать на Google Play.",
+        "keywords": "Ragdoll Destruction, физическая песочница, ragdoll, sandbox, Android, Google Play"
+      }
+    },
+    {
+      "slug": "master-of-3-tiles",
+      "title": "Master Of 3 Tiles",
+      "tagline": "Три-в-ряд в духе маджонга: собирайте тройки и разбирайте доски без таймера.",
+      "short": "Тайл-матч с механикой маджонга: спокойные головоломки на 5–10 минут.",
+      "icon": "images/master_tiles.png",
+      "accent": "#10b981",
+      "kind": "android",
+      "tags": ["Tile Match", "Mahjong", "Puzzle"],
+      "engine": "Defold",
+      "genre": "Тайл-матч",
+      "players": "Одиночная",
+      "price": "Бесплатно",
+      "status": "Релиз",
+      "statusLabel": "Google Play",
+      "description": [
+        "Master Of 3 Tiles — головоломка, где нужно собирать по три одинаковые плитки и постепенно освобождать поле. Знакомое правило маджонга в компактном формате для коротких сессий.",
+        "Доски становятся плотнее, а наборы — разнообразнее. Без таймера и штрафов: можно думать столько, сколько нужно."
+      ],
+      "features": [
+        { "title": "Правило трёх плиток", "text": "Классическая логика маджонга в простом формате." },
+        { "title": "Без таймера", "text": "Спокойный темп и никаких штрафов за раздумья." },
+        { "title": "Прогрессия досок", "text": "Постепенно усложняющиеся раскладки и наборы." },
+        { "title": "Короткие сессии", "text": "Одна партия — 5–10 минут." }
+      ],
+      "controls": [],
+      "screenshots": [],
+      "links": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.tinyheartstudios.brainstorm",
+        "privacy": "privacy/master-of-3-tiles/"
+      },
+      "relatedArticles": [],
+      "seo": {
+        "title": "Master Of 3 Tiles — маджонг-головоломка на Android | Alexander Gellert",
+        "description": "Master Of 3 Tiles — спокойный тайл-матч с механикой маджонга: собирайте тройки, разбирайте доски и играйте без таймера. Скачать на Google Play.",
+        "keywords": "Master Of 3 Tiles, маджонг, три в ряд, tile match, головоломка, Android"
+      }
+    },
+    {
+      "slug": "perimeter",
+      "title": "Perimeter Survival",
+      "tagline": "3D-выживание в лесу: укрепляйте периметр и держите оборону ночью.",
+      "short": "Unity 3D survival: днём — ресурсы и стены, ночью — оборона от монстров.",
+      "icon": "images/perimeter.png",
+      "accent": "#f59e0b",
+      "kind": "android",
+      "tags": ["Unity", "3D Survival", "Defense"],
+      "engine": "Unity",
+      "genre": "3D-выживание",
+      "players": "Одиночная",
+      "price": "Бесплатно",
+      "status": "Релиз",
+      "statusLabel": "Google Play",
+      "description": [
+        "Perimeter Survival — 3D-выживание в лесу. Днём вы собираете ресурсы и укрепляете убежище, ночью — отбиваетесь от монстров, которые приходят на свет и шум.",
+        "Ключ к прогрессу — планирование периметра: стены, ловушки и маршруты отхода решают больше, чем оружие."
+      ],
+      "features": [
+        { "title": "Цикл день/ночь", "text": "Днём — подготовка, ночью — оборона." },
+        { "title": "Строительство укреплений", "text": "Стены, баррикады и ловушки вокруг убежища." },
+        { "title": "Оборона от монстров", "text": "Волны врагов нарастают с каждой ночью." },
+        { "title": "Мобильная оптимизация", "text": "MultiMesh, LOD и бюджеты кадра для стабильных 60 FPS." }
+      ],
+      "controls": [],
+      "screenshots": [],
+      "links": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=com.ths.survival.forest.shelter.monsters",
+        "privacy": "privacy/perimeter/"
+      },
+      "relatedArticles": [],
+      "seo": {
+        "title": "Perimeter Survival — 3D-выживание в лесу на Android | Alexander Gellert",
+        "description": "Perimeter Survival — мобильное 3D-выживание: собирайте ресурсы днём, укрепляйте периметр и отбивайтесь от монстров ночью. Скачать на Google Play.",
+        "keywords": "Perimeter Survival, 3D выживание, survival, оборона, Unity, Android"
+      }
+    },
+    {
+      "slug": "mine-kart",
+      "title": "Mine Kart",
+      "tagline": "3D-гонки на вагонетках: разгон, апгрейды и аварии в шахтах.",
+      "short": "Аркадные гонки на вагонетках по шахтам: трассы, прокачка карта и крафт.",
+      "icon": "images/mine_kart.png",
+      "accent": "#f97316",
+      "kind": "android",
+      "tags": ["Defold", "Racing", "3D", "Arcade"],
+      "engine": "Defold",
+      "genre": "Аркадные гонки",
+      "players": "Одиночная",
+      "price": "Бесплатно",
+      "status": "Релиз",
+      "statusLabel": "Google Play",
+      "description": [
+        "Mine Kart. Crash & Craft 3D — аркадные гонки на вагонетках по шахтам. Разгоняйтесь между рельсами, уворачивайтесь от препятствий и собирайте ресурсы по пути.",
+        "Заработанное уходит в прокачку карта и крафт — так следующая попытка проходит дальше и быстрее."
+      ],
+      "features": [
+        { "title": "3D-трассы", "text": "Шахты, тоннели и перепады высот на скорости." },
+        { "title": "Прокачка карта", "text": "Улучшения скорости, управления и прочности." },
+        { "title": "Крафт", "text": "Собирайте ресурсы и открывайте новые детали." },
+        { "title": "HTML5-ядро", "text": "Игровая логика на Defold, упакованная в мобильное приложение." }
+      ],
+      "controls": [],
+      "screenshots": [],
+      "links": {
+        "googlePlay": "https://play.google.com/store/apps/details?id=minekart.pixelracing.bestracing",
+        "privacy": "privacy/mine-kart/"
+      },
+      "relatedArticles": [],
+      "seo": {
+        "title": "Mine Kart. Crash & Craft 3D — гонки на вагонетках | Alexander Gellert",
+        "description": "Mine Kart. Crash & Craft 3D — аркадные 3D-гонки на вагонетках: трассы в шахтах, прокачка карта и крафт. Скачать на Google Play.",
+        "keywords": "Mine Kart, гонки на вагонетках, 3D гонки, arcade racing, Defold, Android"
+      }
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07090e">
+    <link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <title>Numbert: Brain Puzzles — математические головоломки | Alexander Gellert</title>
+    <meta name="description" content="Numbert — мобильный тренажёр математики и логики с процедурной генерацией и гарантированным решением. Скачать на Google Play.">
+    <meta name="keywords" content="Numbert, математические головоломки, IQ тренажёр, логика, Defold, Google Play">
+    <meta name="author" content="Alexander Gellert">
+    <link rel="canonical" href="https://a-gellert.github.io/games/numbert/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Open Graph / Facebook / Telegram -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Alexander Gellert — Games">
+    <meta property="og:url" content="https://a-gellert.github.io/games/numbert/">
+    <meta property="og:title" content="Numbert: Brain Puzzles — математические головоломки | Alexander Gellert">
+    <meta property="og:description" content="Numbert — мобильный тренажёр математики и логики с процедурной генерацией и гарантированным решением. Скачать на Google Play.">
+    <meta property="og:image" content="https://a-gellert.github.io/images/numbert.png">
+    <meta property="og:locale" content="ru_RU">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Numbert: Brain Puzzles — математические головоломки | Alexander Gellert">
+    <meta name="twitter:description" content="Numbert — мобильный тренажёр математики и логики с процедурной генерацией и гарантированным решением. Скачать на Google Play.">
+    <meta name="twitter:image" content="https://a-gellert.github.io/images/numbert.png">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Numbert: Brain Puzzles",
+  "description": "Numbert — мобильный тренажёр математики и логики с процедурной генерацией и гарантированным решением. Скачать на Google Play.",
+  "url": "https://a-gellert.github.io/games/numbert/",
+  "image": "https://a-gellert.github.io/images/numbert.png",
+  "genre": "Головоломка",
+  "gamePlatform": [
+    "Android"
+  ],
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "author": {
+    "@type": "Person",
+    "name": "Alexander Gellert",
+    "url": "https://a-gellert.github.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Tiny Heart Studios",
+    "url": "https://a-gellert.github.io/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  }
+}
+    </script>
+
+    <link rel="stylesheet" href="../../style.css">
+    <script>
+        document.documentElement.classList.add('js');
+        window.setTimeout(function () {
+            if (!window.__UI_MOTION_BOOTED__) document.documentElement.classList.remove('js');
+        }, 3000);
+    </script>
+</head>
+<body>
+
+<div class="scroll-progress"><div class="scroll-progress__bar"></div></div>
+
+<!-- Navigation Bar -->
+<nav class="top-nav">
+    <div class="nav-container">
+        <a href="../../" class="nav-brand">
+            <span class="nav-avatar-mini">AG</span>
+            <span>Alexander Gellert</span>
+        </a>
+        <button class="nav-menu-btn" type="button" aria-label="Открыть меню" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links">
+            <a href="../../games/" class="nav-link active">Игры</a>
+            <a href="../../blog/" class="nav-link">Блог</a>
+            <a href="../../trends/" class="nav-link">Рынок</a>
+            <a href="https://t.me/tiny_game" target="_blank" rel="noopener" class="nav-tg-btn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .37z"/></svg>
+                @tiny_game
+            </a>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+
+<main>
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="../../">Главная</a>
+        <span class="breadcrumbs-sep">/</span>
+        <a href="../../games/">Игры</a>
+        <span class="breadcrumbs-sep">/</span>
+        <span aria-current="page">Numbert: Brain Puzzles</span>
+    </nav>
+
+    <section class="game-hero" style="--game-cover: url('../../images/numbert.png'); --game-accent: #a855f7;" data-reveal>
+        <div class="game-hero-inner">
+            <img class="game-hero-icon" src="../../images/numbert.png" alt="Numbert: Brain Puzzles — иконка" width="112" height="112" decoding="async">
+            <div class="game-hero-body">
+                <div class="game-hero-eyebrow">
+                    <span>Google Play</span>
+                    <span class="game-hero-dot">•</span>
+                    <span>Android</span>
+                </div>
+                <h1 class="game-hero-title">Numbert: Brain Puzzles</h1>
+                <p class="game-hero-tagline">Математические головоломки с процедурной генерацией и честной сложностью.</p>
+                <div class="game-hero-tags">
+                    <span class="tag tag-highlight">Defold</span>
+                    <span class="tag">Math</span>
+                    <span class="tag">Logic</span>
+                    <span class="tag">Puzzle</span>
+                </div>
+                <div class="links-row game-hero-actions">
+                        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=brain.puzzles.iq.braintraining.math.logictrainer" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186a2.372 2.372 0 0 1-.61-1.616V3.43c0-.64.225-1.229.609-1.616zM15.206 13.414l2.766-2.766a1.18 1.18 0 0 1 1.67 0l2.744 2.744a1.18 1.18 0 0 1 0 1.67l-2.744 2.744a1.18 1.18 0 0 1-1.67 0l-2.766-2.766zM4.743 0.68L14.73 10.667l-2.35 2.35L1.758 2.395A2.378 2.378 0 0 1 4.743.68zM4.743 23.32a2.378 2.378 0 0 1-2.985-1.715l10.622-10.622 2.35 2.35L4.743 23.32z"/></svg> Google Play</a>
+                        <a class="btn btn-outline" href="../../privacy/numbert/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-5.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg> Privacy</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <div class="game-layout">
+        <div class="game-main">
+            <section class="game-block">
+                <h2 class="game-block-title"><span class="game-block-num">01 //</span> Об игре</h2>
+                <div class="game-description">
+                    <p>Numbert — тренажёр математики и логики. Каждая головоломка строится обратным конструированием: генератор сначала создаёт решение, а потом прячет часть условий, поэтому тупиковых раскладов не бывает.</p>
+                    <p>Сложность растёт адаптивно: игра отслеживает точность и время и добавляет новые правила только тогда, когда предыдущие освоены.</p>
+                </div>
+            </section>
+
+            <section class="game-block">
+                <h2 class="game-block-title"><span class="game-block-num">02 //</span> Что внутри</h2>
+                <div class="game-features">
+                    <div class="game-feature">
+                        <span class="game-feature-num">01</span>
+                        <div>
+                            <h3>Гарантированное решение</h3>
+                            <p>Обратная генерация исключает нерешаемые раскладки.</p>
+                        </div>
+                    </div>
+                    <div class="game-feature">
+                        <span class="game-feature-num">02</span>
+                        <div>
+                            <h3>Адаптивная сложность</h3>
+                            <p>Новые правила появляются по мере освоения текущих.</p>
+                        </div>
+                    </div>
+                    <div class="game-feature">
+                        <span class="game-feature-num">03</span>
+                        <div>
+                            <h3>Тренировка счёта</h3>
+                            <p>Короткие сессии на арифметику, логику и внимание.</p>
+                        </div>
+                    </div>
+                    <div class="game-feature">
+                        <span class="game-feature-num">04</span>
+                        <div>
+                            <h3>Без спешки</h3>
+                            <p>Подсказки без спойлеров и комфортный темп.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            
+            <section class="game-block">
+                <h2 class="game-block-title"><span class="game-block-num">03 //</span> В блоге разработчика</h2>
+                <div class="blog-grid game-related-grid">
+                    <a class="card blog-card" href="../../blog/#numbert-math-puzzle-architecture">
+                    <div>
+                        <div class="blog-meta-top">
+                            <span class="category-badge cat-how-to">Как сделать</span>
+                            <span class="read-time">12 мин</span>
+                        </div>
+                        <h3 class="blog-card-title">Генератор головоломок Numbert: как гарантировать решение и не убить интерес</h3>
+                        <p class="blog-card-desc">Архитектура процедурной генерации математических уровней: обратное конструирование, дерево решений, метрика сложности и адаптивные подсказки без спойлеров.</p>
+                    </div>
+                    <div>
+                        <div class="blog-footer-row">
+                            <span class="blog-date">2026-09-20</span>
+                            <span class="blog-read-link">Читать →</span>
+                        </div>
+                    </div>
+                </a>
+                </div>
+            </section>
+        </div>
+
+        <aside class="game-sidebar">
+            <div class="card game-sidebar-card">
+                <h2 class="game-sidebar-title">Детали</h2>
+                <dl class="game-info-list">
+                        <div class="game-info-row"><dt>Движок</dt><dd>Defold</dd></div>
+                        <div class="game-info-row"><dt>Жанр</dt><dd>Головоломка</dd></div>
+                        <div class="game-info-row"><dt>Платформы</dt><dd>Android</dd></div>
+                        <div class="game-info-row"><dt>Режим</dt><dd>Одиночная</dd></div>
+                        <div class="game-info-row"><dt>Цена</dt><dd>Бесплатно</dd></div>
+                        <div class="game-info-row"><dt>Статус</dt><dd>Релиз</dd></div>
+                </dl>
+            </div>
+            <div class="card game-sidebar-card game-sidebar-links">
+                <h2 class="game-sidebar-title">Ссылки</h2>
+                        <a class="sidebar-link" href="https://play.google.com/store/apps/details?id=brain.puzzles.iq.braintraining.math.logictrainer" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.609 1.814L13.792 12 3.61 22.186a2.372 2.372 0 0 1-.61-1.616V3.43c0-.64.225-1.229.609-1.616zM15.206 13.414l2.766-2.766a1.18 1.18 0 0 1 1.67 0l2.744 2.744a1.18 1.18 0 0 1 0 1.67l-2.744 2.744a1.18 1.18 0 0 1-1.67 0l-2.766-2.766zM4.743 0.68L14.73 10.667l-2.35 2.35L1.758 2.395A2.378 2.378 0 0 1 4.743.68zM4.743 23.32a2.378 2.378 0 0 1-2.985-1.715l10.622-10.622 2.35 2.35L4.743 23.32z"/></svg> Google Play</a>
+                        <a class="sidebar-link" href="../../privacy/numbert/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-5.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg> Политика конфиденциальности</a>
+            </div>
+            <div class="card game-sidebar-card game-sidebar-tg">
+                <h2 class="game-sidebar-title">Девлог</h2>
+                <p>Разборы механик, шейдеры и цифры релизов — в канале @tiny_game.</p>
+                <a class="btn btn-telegram" href="https://t.me/tiny_game" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .37z"/></svg> Подписаться</a>
+            </div>
+        </aside>
+    </div>
+
+    <section class="game-block">
+                <div class="section-header game-block-header">
+                    <h2 class="game-block-title"><span class="game-block-num">04 //</span> Другие игры</h2>
+                    <a href="../../games/" class="section-header-link">Все игры →</a>
+                </div>
+                <div class="games-grid">
+                    <a class="card game-card game-card--playable" href="../../games/the-great-potato-war/" data-reveal>
+                    <div class="game-card-top">
+                        <img src="../../images/games/the-great-potato-war/icon.jpg" alt="The Great Potato War — иконка" class="game-icon" loading="lazy" decoding="async" width="64" height="64">
+                        <div class="game-info">
+                            <h3 class="game-title">The Great Potato War</h3>
+                            <div class="tags-row">
+                                <span class="tag tag-highlight">Defold</span>
+                                <span class="tag">Artillery</span>
+                                <span class="tag">Turn-based</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="game-desc">Артиллерийский шутер про картофельный спецназ: тяните рогатку, учитывайте ветер и разносите острова в клочья. Играется прямо в браузере.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform"><span class="game-card-live"></span>Играть в браузере</span>
+                        <span class="game-card-cta">Открыть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
+                    </div>
+                </a>
+                    <a class="card game-card" href="../../games/smash-arena/" data-reveal>
+                    <div class="game-card-top">
+                        <img src="../../images/smash_arena.png" alt="Smash Arena — иконка" class="game-icon" loading="lazy" decoding="async" width="64" height="64">
+                        <div class="game-info">
+                            <h3 class="game-title">Smash Arena</h3>
+                            <div class="tags-row">
+                                <span class="tag tag-highlight">Defold</span>
+                                <span class="tag">PvP Action</span>
+                                <span class="tag">Multiplayer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="game-desc">Соревновательная PvP-арена на Defold: уникальные герои, тактические бои и короткие матчи.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform">Android</span>
+                        <span class="game-card-cta">Открыть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
+                    </div>
+                </a>
+                    <a class="card game-card" href="../../games/ragdoll-destruction/" data-reveal>
+                    <div class="game-card-top">
+                        <img src="../../images/ragdoll.png" alt="Ragdoll Destruction — иконка" class="game-icon" loading="lazy" decoding="async" width="64" height="64">
+                        <div class="game-info">
+                            <h3 class="game-title">Ragdoll Destruction</h3>
+                            <div class="tags-row">
+                                <span class="tag tag-highlight">Physics</span>
+                                <span class="tag">Sandbox</span>
+                                <span class="tag">Ragdoll</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="game-desc">Physics sandbox на Android: стройте ловушки, запускайте цепные реакции и зарабатывайте очки за разрушения.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform">Android</span>
+                        <span class="game-card-cta">Открыть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
+                    </div>
+                </a>
+                </div>
+            </section>
+
+</main>
+
+<footer>
+        <div class="footer-nav">
+            <a href="../../games/">Игры</a>
+            <a href="../../blog/">Блог</a>
+            <a href="../../trends/">Рынок</a>
+            <a href="../../privacy/">Privacy</a>
+            <a href="https://t.me/tiny_game" target="_blank" rel="noopener" class="footer-tg-link">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .37z"/></svg>
+                Telegram @tiny_game
+            </a>
+            <a href="mailto:oblistud@gmail.com">Контакты</a>
+        </div>
+        <div class="footer-bottom">
+            © 2026 Alexander Gellert. Tiny Heart Studios. All rights reserved.<br>
+            <a href="../../privacy/">Privacy</a> •
+            <a href="../../privacy/smash-arena/">Smash Arena</a> •
+            <a href="../../privacy/numbert/">Numbert</a> •
+            <a href="../../privacy/ragdoll-destruction/">Ragdoll</a> •
+            <a href="../../privacy/master-of-3-tiles/">Master of 3 Tiles</a> •
+            <a href="../../privacy/perimeter/">Perimeter</a> •
+            <a href="../../privacy/mine-kart/">Mine Kart</a> •
+            <a href="../../app-ads.txt">app-ads.txt</a>
+        </div>
+    </footer>
+
+</div>
+
+<script src="../../js/game-player.js"></script>
+<script src="../../js/main.js"></script>
+
+</body>
+</html>

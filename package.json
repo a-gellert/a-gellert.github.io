@@ -7,6 +7,8 @@
   "scripts": {
     "update-trends": "node scripts/update-market-intelligence.mjs",
     "build-articles": "node scripts/build-articles.mjs",
+    "build-games": "node scripts/build-games.mjs",
+    "sync-itch": "node scripts/sync-itch.mjs && node scripts/build-games.mjs",
     "check-links": "node scripts/check-links.mjs"
   },
   "keywords": [

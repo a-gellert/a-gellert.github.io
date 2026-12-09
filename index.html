@@ -7,8 +7,8 @@
     <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <title>Alexander Gellert — Indie Game Developer, Блог & Игры | Tiny Heart Studios</title>
-    <meta name="description" content="Официальный сайт инди-разработчика Alexander Gellert (Tiny Heart Studios). Мобильные игры на Defold и Unity, блог по геймдеву и аналитика игрового рынка.">
-    <meta name="keywords" content="Alexander Gellert, Александр Геллерт, Tiny Heart Studios, инди-разработчик, геймдев, Defold, Unity, Godot 4, Smash Arena, Numbert, Perimeter Survival, блог разработчика игр, аналитика игр, tiny_game, mobile games, devlog">
+    <meta name="description" content="Официальный сайт инди-разработчика Alexander Gellert (Tiny Heart Studios). The Great Potato War — играть в браузере, мобильные игры на Defold и Unity, блог по геймдеву и аналитика игрового рынка.">
+    <meta name="keywords" content="Alexander Gellert, Александр Геллерт, Tiny Heart Studios, инди-разработчик, геймдев, Defold, Unity, Godot 4, Smash Arena, Numbert, Perimeter Survival, The Great Potato War, Mine Kart, играть в браузере, HTML5 игра, блог разработчика игр, аналитика игр, tiny_game, mobile games, devlog">
     <meta name="author" content="Alexander Gellert">
     <link rel="canonical" href="https://a-gellert.github.io/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,15 +20,15 @@
     <meta property="og:site_name" content="Alexander Gellert — Portfolio & Devlog">
     <meta property="og:url" content="https://a-gellert.github.io/">
     <meta property="og:title" content="Alexander Gellert — Indie Game Developer & Devlog">
-    <meta property="og:description" content="Мобильные и веб-игры (Smash Arena, Numbert, Perimeter), статьи по геймдеву и Telegram-канал @tiny_game.">
-    <meta property="og:image" content="https://a-gellert.github.io/images/smash_arena.png">
+    <meta property="og:description" content="Веб-игра The Great Potato War, мобильные игры (Smash Arena, Numbert, Perimeter), статьи по геймдеву и Telegram-канал @tiny_game.">
+    <meta property="og:image" content="https://a-gellert.github.io/images/games/the-great-potato-war/cover.jpg">
     <meta property="og:locale" content="ru_RU">
 
     <!-- Twitter Cards -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Alexander Gellert — Indie Game Developer">
     <meta name="twitter:description" content="Разработка игр на Defold и Godot 4, статьи, шейдеры и Telegram @tiny_game.">
-    <meta name="twitter:image" content="https://a-gellert.github.io/images/smash_arena.png">
+    <meta name="twitter:image" content="https://a-gellert.github.io/images/games/the-great-potato-war/cover.jpg">
 
     <!-- JSON-LD Structured Data for Search Engines & AI Search (Google, Yandex, GPTBot, Perplexity) -->
     <script type="application/ld+json">
@@ -75,6 +75,27 @@
           "operatingSystem": "Android",
           "applicationCategory": "GameApplication",
           "installUrl": "https://play.google.com/store/apps/details?id=com.ths.survival.forest.shelter.monsters",
+          "author": { "@id": "https://a-gellert.github.io/#person" }
+        },
+        {
+          "@type": "VideoGame",
+          "name": "The Great Potato War",
+          "url": "https://a-gellert.github.io/games/the-great-potato-war/",
+          "image": "https://a-gellert.github.io/images/games/the-great-potato-war/cover.jpg",
+          "genre": "Turn-based artillery",
+          "gamePlatform": ["Web browser", "Android"],
+          "operatingSystem": "Web browser, Android",
+          "applicationCategory": "GameApplication",
+          "playMode": ["SinglePlayer", "MultiPlayer"],
+          "installUrl": "https://play.google.com/store/apps/details?id=com.turnbased.artillery.potato.war",
+          "author": { "@id": "https://a-gellert.github.io/#person" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Mine Kart. Crash & Craft 3D",
+          "operatingSystem": "Android",
+          "applicationCategory": "GameApplication",
+          "installUrl": "https://play.google.com/store/apps/details?id=minekart.pixelracing.bestracing",
           "author": { "@id": "https://a-gellert.github.io/#person" }
         }
       ]
@@ -334,174 +355,167 @@
                 <h2 class="section-title">
                     <span class="sec-num">02 //</span> Игровые проекты
                 </h2>
+                <a href="games/" class="section-header-link">
+                    Все игры →
+                </a>
             </div>
 
             <div class="games-grid">
-                <!-- Smash Arena Card -->
-                <div class="card game-card" data-reveal>
+
+                <!-- GAMES:START -->
+
+                <a class="card game-card game-card--playable" href="games/the-great-potato-war/" data-reveal>
                     <div class="game-card-top">
-                        <img src="images/smash_arena.png" alt="Smash Arena Icon" class="game-icon" loading="lazy" decoding="async">
+                        <img src="images/games/the-great-potato-war/icon.jpg" alt="The Great Potato War — иконка" class="game-icon" loading="lazy" decoding="async" width="64" height="64">
+                        <div class="game-info">
+                            <h3 class="game-title">The Great Potato War</h3>
+                            <div class="tags-row">
+                                <span class="tag tag-highlight">Defold</span>
+                                <span class="tag">Artillery</span>
+                                <span class="tag">Turn-based</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="game-desc">Артиллерийский шутер про картофельный спецназ: тяните рогатку, учитывайте ветер и разносите острова в клочья. Играется прямо в браузере.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform"><span class="game-card-live"></span>Играть в браузере</span>
+                        <span class="game-card-cta">Открыть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
+                    </div>
+                </a>
+
+                <a class="card game-card" href="games/smash-arena/" data-reveal>
+                    <div class="game-card-top">
+                        <img src="images/smash_arena.png" alt="Smash Arena — иконка" class="game-icon" loading="lazy" decoding="async" width="64" height="64">
                         <div class="game-info">
                             <h3 class="game-title">Smash Arena</h3>
                             <div class="tags-row">
                                 <span class="tag tag-highlight">Defold</span>
                                 <span class="tag">PvP Action</span>
+                                <span class="tag">Multiplayer</span>
                             </div>
                         </div>
                     </div>
-
-                    <p class="game-desc">
-                        Jump into the fast-paced PvP arena! Choose unique heroes, master tactical combat, and climb to glory.
-                    </p>
-
-                    <div class="links-row">
-                        <a href="https://play.google.com/store/apps/details?id=best.pvp.smasharena.battle" class="btn" target="_blank" rel="noopener">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M3.609 1.814L13.792 12 3.61 22.186a2.372 2.372 0 0 1-.61-1.616V3.43c0-.64.225-1.229.609-1.616zM15.206 13.414l2.766-2.766a1.18 1.18 0 0 1 1.67 0l2.744 2.744a1.18 1.18 0 0 1 0 1.67l-2.744 2.744a1.18 1.18 0 0 1-1.67 0l-2.766-2.766zM4.743 0.68L14.73 10.667l-2.35 2.35L1.758 2.395A2.378 2.378 0 0 1 4.743.68zM4.743 23.32a2.378 2.378 0 0 1-2.985-1.715l10.622-10.622 2.35 2.35L4.743 23.32z"/>
-                            </svg>
-                            Google Play
-                        </a>
-                        <a href="privacy/smash-arena/" class="btn btn-outline">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-5.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
-                            </svg>
-                            Privacy
-                        </a>
+                    <p class="game-desc">Соревновательная PvP-арена на Defold: уникальные герои, тактические бои и короткие матчи.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform">Android</span>
+                        <span class="game-card-cta">Открыть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
                     </div>
-                </div>
+                </a>
 
-                <!-- Numbert Card -->
-                <div class="card game-card" data-reveal>
+                <a class="card game-card" href="games/numbert/" data-reveal>
                     <div class="game-card-top">
-                        <img src="images/numbert.png" alt="Numbert Icon" class="game-icon" loading="lazy" decoding="async">
+                        <img src="images/numbert.png" alt="Numbert: Brain Puzzles — иконка" class="game-icon" loading="lazy" decoding="async" width="64" height="64">
                         <div class="game-info">
                             <h3 class="game-title">Numbert: Brain Puzzles</h3>
                             <div class="tags-row">
                                 <span class="tag tag-highlight">Defold</span>
-                                <span class="tag">Math & Logic</span>
-                                <span class="tag">IQ Trainer</span>
+                                <span class="tag">Math</span>
+                                <span class="tag">Logic</span>
                             </div>
                         </div>
                     </div>
-
-                    <p class="game-desc">
-                        Train your brain, sharpen your math skills, and solve challenging logic puzzles in Numbert.
-                    </p>
-
-                    <div class="links-row">
-                        <a href="https://play.google.com/store/apps/details?id=brain.puzzles.iq.braintraining.math.logictrainer" class="btn" target="_blank" rel="noopener">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M3.609 1.814L13.792 12 3.61 22.186a2.372 2.372 0 0 1-.61-1.616V3.43c0-.64.225-1.229.609-1.616zM15.206 13.414l2.766-2.766a1.18 1.18 0 0 1 1.67 0l2.744 2.744a1.18 1.18 0 0 1 0 1.67l-2.744 2.744a1.18 1.18 0 0 1-1.67 0l-2.766-2.766zM4.743 0.68L14.73 10.667l-2.35 2.35L1.758 2.395A2.378 2.378 0 0 1 4.743.68zM4.743 23.32a2.378 2.378 0 0 1-2.985-1.715l10.622-10.622 2.35 2.35L4.743 23.32z"/>
-                            </svg>
-                            Google Play
-                        </a>
-                        <a href="privacy/numbert/" class="btn btn-outline">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-5.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
-                            </svg>
-                            Privacy
-                        </a>
+                    <p class="game-desc">Тренажёр логики и счёта: головоломки генерируются с гарантированным решением.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform">Android</span>
+                        <span class="game-card-cta">Открыть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
                     </div>
-                </div>
+                </a>
 
-                <!-- Ragdoll Destruction Playground Card -->
-                <div class="card game-card" data-reveal>
+                <a class="card game-card" href="games/ragdoll-destruction/" data-reveal>
                     <div class="game-card-top">
-                        <img src="images/ragdoll.png" alt="Ragdoll Destruction Playground Icon" class="game-icon" loading="lazy" decoding="async">
+                        <img src="images/ragdoll.png" alt="Ragdoll Destruction — иконка" class="game-icon" loading="lazy" decoding="async" width="64" height="64">
                         <div class="game-info">
                             <h3 class="game-title">Ragdoll Destruction</h3>
                             <div class="tags-row">
                                 <span class="tag tag-highlight">Physics</span>
                                 <span class="tag">Sandbox</span>
+                                <span class="tag">Ragdoll</span>
                             </div>
                         </div>
                     </div>
-
-                    <p class="game-desc">
-                        Unleash total ragdoll chaos! Experiment with physics, custom contraptions, and hilarious destruction.
-                    </p>
-
-                    <div class="links-row">
-                        <a href="https://play.google.com/store/apps/details?id=com.Ragdoll.Playground.Sandbox.Physics.RagdollDestructionPlayground" class="btn" target="_blank" rel="noopener">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M3.609 1.814L13.792 12 3.61 22.186a2.372 2.372 0 0 1-.61-1.616V3.43c0-.64.225-1.229.609-1.616zM15.206 13.414l2.766-2.766a1.18 1.18 0 0 1 1.67 0l2.744 2.744a1.18 1.18 0 0 1 0 1.67l-2.744 2.744a1.18 1.18 0 0 1-1.67 0l-2.766-2.766zM4.743 0.68L14.73 10.667l-2.35 2.35L1.758 2.395A2.378 2.378 0 0 1 4.743.68zM4.743 23.32a2.378 2.378 0 0 1-2.985-1.715l10.622-10.622 2.35 2.35L4.743 23.32z"/>
-                            </svg>
-                            Google Play
-                        </a>
-                        <a href="privacy/ragdoll-destruction/" class="btn btn-outline">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-5.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
-                            </svg>
-                            Privacy
-                        </a>
+                    <p class="game-desc">Physics sandbox на Android: стройте ловушки, запускайте цепные реакции и зарабатывайте очки за разрушения.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform">Android</span>
+                        <span class="game-card-cta">Открыть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
                     </div>
-                </div>
+                </a>
 
-                <!-- Master Of 3 Tiles Card -->
-                <div class="card game-card" data-reveal>
+                <a class="card game-card" href="games/master-of-3-tiles/" data-reveal>
                     <div class="game-card-top">
-                        <img src="images/master_tiles.png" alt="Master Of 3 Tiles Icon" class="game-icon" loading="lazy" decoding="async">
+                        <img src="images/master_tiles.png" alt="Master Of 3 Tiles — иконка" class="game-icon" loading="lazy" decoding="async" width="64" height="64">
                         <div class="game-info">
                             <h3 class="game-title">Master Of 3 Tiles</h3>
                             <div class="tags-row">
                                 <span class="tag tag-highlight">Tile Match</span>
                                 <span class="tag">Mahjong</span>
+                                <span class="tag">Puzzle</span>
                             </div>
                         </div>
                     </div>
-
-                    <p class="game-desc">
-                        Match triple tiles, clear beautiful boards, and relax your mind with rewarding Mahjong puzzle gameplay.
-                    </p>
-
-                    <div class="links-row">
-                        <a href="https://play.google.com/store/apps/details?id=com.tinyheartstudios.brainstorm" class="btn" target="_blank" rel="noopener">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M3.609 1.814L13.792 12 3.61 22.186a2.372 2.372 0 0 1-.61-1.616V3.43c0-.64.225-1.229.609-1.616zM15.206 13.414l2.766-2.766a1.18 1.18 0 0 1 1.67 0l2.744 2.744a1.18 1.18 0 0 1 0 1.67l-2.744 2.744a1.18 1.18 0 0 1-1.67 0l-2.766-2.766zM4.743 0.68L14.73 10.667l-2.35 2.35L1.758 2.395A2.378 2.378 0 0 1 4.743.68zM4.743 23.32a2.378 2.378 0 0 1-2.985-1.715l10.622-10.622 2.35 2.35L4.743 23.32z"/>
-                            </svg>
-                            Google Play
-                        </a>
-                        <a href="privacy/master-of-3-tiles/" class="btn btn-outline">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-5.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
-                            </svg>
-                            Privacy
-                        </a>
+                    <p class="game-desc">Тайл-матч с механикой маджонга: спокойные головоломки на 5–10 минут.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform">Android</span>
+                        <span class="game-card-cta">Открыть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
                     </div>
-                </div>
+                </a>
 
-                <!-- Perimeter: 3D Forest Survival Card -->
-                <div class="card game-card" data-reveal>
+                <a class="card game-card" href="games/perimeter/" data-reveal>
                     <div class="game-card-top">
-                        <img src="images/perimeter.png" alt="Perimeter: 3D Forest Survival Icon" class="game-icon" loading="lazy" decoding="async">
+                        <img src="images/perimeter.png" alt="Perimeter Survival — иконка" class="game-icon" loading="lazy" decoding="async" width="64" height="64">
                         <div class="game-info">
                             <h3 class="game-title">Perimeter Survival</h3>
                             <div class="tags-row">
                                 <span class="tag tag-highlight">Unity</span>
                                 <span class="tag">3D Survival</span>
+                                <span class="tag">Defense</span>
                             </div>
                         </div>
                     </div>
-
-                    <p class="game-desc">
-                        Survive the deep forest, fortify your shelter perimeter, and fight off lurking nighttime monsters.
-                    </p>
-
-                    <div class="links-row">
-                        <a href="https://play.google.com/store/apps/details?id=com.ths.survival.forest.shelter.monsters" class="btn" target="_blank" rel="noopener">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M3.609 1.814L13.792 12 3.61 22.186a2.372 2.372 0 0 1-.61-1.616V3.43c0-.64.225-1.229.609-1.616zM15.206 13.414l2.766-2.766a1.18 1.18 0 0 1 1.67 0l2.744 2.744a1.18 1.18 0 0 1 0 1.67l-2.744 2.744a1.18 1.18 0 0 1-1.67 0l-2.766-2.766zM4.743 0.68L14.73 10.667l-2.35 2.35L1.758 2.395A2.378 2.378 0 0 1 4.743.68zM4.743 23.32a2.378 2.378 0 0 1-2.985-1.715l10.622-10.622 2.35 2.35L4.743 23.32z"/>
-                            </svg>
-                            Google Play
-                        </a>
-                        <a href="privacy/perimeter/" class="btn btn-outline">
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-                                <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-5.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
-                            </svg>
-                            Privacy
-                        </a>
+                    <p class="game-desc">Unity 3D survival: днём — ресурсы и стены, ночью — оборона от монстров.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform">Android</span>
+                        <span class="game-card-cta">Открыть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
                     </div>
-                </div>
+                </a>
+
+                <a class="card game-card" href="games/mine-kart/" data-reveal>
+                    <div class="game-card-top">
+                        <img src="images/mine_kart.png" alt="Mine Kart — иконка" class="game-icon" loading="lazy" decoding="async" width="64" height="64">
+                        <div class="game-info">
+                            <h3 class="game-title">Mine Kart</h3>
+                            <div class="tags-row">
+                                <span class="tag tag-highlight">Defold</span>
+                                <span class="tag">Racing</span>
+                                <span class="tag">3D</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="game-desc">Аркадные гонки на вагонетках по шахтам: трассы, прокачка карта и крафт.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform">Android</span>
+                        <span class="game-card-cta">Открыть <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
+                    </div>
+                </a>
+
+                <a class="card game-card game-card--all" href="games/" data-reveal>
+                    <div class="game-card-top">
+                        <span class="game-icon game-icon--glyph" aria-hidden="true">▦</span>
+                        <div class="game-info">
+                            <h3 class="game-title">Каталог игр</h3>
+                            <div class="tags-row">
+                                <span class="tag tag-highlight">Все проекты</span>
+                                <span class="tag">Web &amp; Android</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="game-desc">Все игры Tiny Heart Studios в одном месте: веб-версии, мобильные релизы и ссылки на описания.</p>
+                    <div class="game-card-footer">
+                        <span class="game-card-platform">7 проектов</span>
+                        <span class="game-card-cta">Открыть каталог <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></span>
+                    </div>
+                </a>
+
+                <!-- GAMES:END -->
             </div>
         </section>
 
