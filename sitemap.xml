@@ -62,7 +62,7 @@
 <!-- GAMES:END -->
   <url>
     <loc>https://a-gellert.github.io/privacy/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
@@ -99,6 +99,12 @@
   <url>
     <loc>https://a-gellert.github.io/privacy/mine-kart/</loc>
     <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://a-gellert.github.io/privacy/imperium/</loc>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>

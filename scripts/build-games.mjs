@@ -164,6 +164,7 @@ function footer(base) {
             <a href="${base}privacy/master-of-3-tiles/">Master of 3 Tiles</a> •
             <a href="${base}privacy/perimeter/">Perimeter</a> •
             <a href="${base}privacy/mine-kart/">Mine Kart</a> •
+            <a href="${base}privacy/imperium/">Imperium</a> •
             <a href="${base}app-ads.txt">app-ads.txt</a>
         </div>
     </footer>`;
